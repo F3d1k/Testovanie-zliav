@@ -1,0 +1,1 @@
+javascript:(function(){var o=parseFloat(prompt('Pôvodná cena (preškrtnutá):').replace(',','.'));var z=parseFloat(prompt('Zľavnená cena:').replace(',','.'));var p=parseFloat(prompt('Uvedená zľava v %:').replace(',','.'));var s=(1-z/o)*100;alert('Uvedená zľava: '+p+'%\nSkutočná zľava: '+s.toFixed(1)+'%\n\n'+(Math.abs(s-p)<=1?'OK':'NESEDÍ'))})()

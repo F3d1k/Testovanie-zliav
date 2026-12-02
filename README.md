@@ -1,4 +1,4 @@
-az si vytvorte záložku 
+1. Raz si vytvorte záložku
 
 Stlačte Ctrl+Shift+B, aby sa zobrazila lišta záložiek.
 Pravý klik na lištu → Pridať stránku.
